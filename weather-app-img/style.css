@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+.card{
+    width: 98%;
+    max-width: 470px;
+    background: linear-gradient(135deg,#00feba,#5b548a);
+    color: #fff;
+    margin: 100px auto 0;
+    padding: 30px 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+.search{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    width: 100%;
+}
+.search input{
+    height: 60px;
+    padding: 0 15px;
+    border: none;
+    outline: none;
+    font-size: 17px;
+    border-radius:30px;
+    background: #ebfffc;
+    color: #555;
+    flex: 1;
+    margin-right: 16px;
+}
+.search button{
+    width: 60px;
+    height: 60px;
+    border: none;
+    outline: none;
+    border-radius: 50%;
+    background: #fff;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.search button img{
+    width: 22px;
+    filter: invert(39%) sepia(98%) saturate(7493%) hue-rotate(174deg) brightness(102%) contrast(101%);
+}
